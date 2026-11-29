@@ -14,6 +14,7 @@
 | [0027-remove-element](https://github.com/aashi-mishra22/DSA-Training/tree/main/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/aashi-mishra22/DSA-Training/tree/main/0036-valid-sudoku/) | Medium |
+| [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aashi-mishra22/DSA-Training/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -306,6 +307,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aashi-mishra22/DSA-Training/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/aashi-mishra22/DSA-Training/tree/main/0022-generate-parentheses/) | Medium |
+| [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aashi-mishra22/DSA-Training/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/aashi-mishra22/DSA-Training/tree/main/0392-is-subsequence/) | Easy |
 ## Manacher
@@ -355,6 +357,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/aashi-mishra22/DSA-Training/tree/main/0011-container-with-most-water/) | Medium |
+| [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/aashi-mishra22/DSA-Training/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aashi-mishra22/DSA-Training/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 ## Backtracking
