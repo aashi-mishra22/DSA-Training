@@ -33,6 +33,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/aashi-mishra22/DSA-Training/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/aashi-mishra22/DSA-Training/tree/main/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/aashi-mishra22/DSA-Training/tree/main/0733-flood-fill/) | Easy |
+| [0860-lemonade-change](https://github.com/aashi-mishra22/DSA-Training/tree/main/0860-lemonade-change/) | Easy |
 | [0867-transpose-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0867-transpose-matrix/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/aashi-mishra22/DSA-Training/tree/main/1051-height-checker/) | Easy |
@@ -359,6 +360,7 @@
 | [0011-container-with-most-water](https://github.com/aashi-mishra22/DSA-Training/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/aashi-mishra22/DSA-Training/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [0860-lemonade-change](https://github.com/aashi-mishra22/DSA-Training/tree/main/0860-lemonade-change/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aashi-mishra22/DSA-Training/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
