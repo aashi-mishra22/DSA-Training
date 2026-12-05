@@ -15,6 +15,7 @@
 | [0027-remove-element](https://github.com/aashi-mishra22/DSA-Training/tree/main/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/aashi-mishra22/DSA-Training/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/aashi-mishra22/DSA-Training/tree/main/0036-valid-sudoku/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
@@ -304,6 +305,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/aashi-mishra22/DSA-Training/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/aashi-mishra22/DSA-Training/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/aashi-mishra22/DSA-Training/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/aashi-mishra22/DSA-Training/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/aashi-mishra22/DSA-Training/tree/main/0287-find-the-duplicate-number/) | Medium |
