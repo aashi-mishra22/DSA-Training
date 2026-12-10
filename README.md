@@ -20,6 +20,7 @@
 | [0037-sudoku-solver](https://github.com/aashi-mishra22/DSA-Training/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
@@ -390,6 +391,7 @@
 | [0037-sudoku-solver](https://github.com/aashi-mishra22/DSA-Training/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
