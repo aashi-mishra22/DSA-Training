@@ -21,6 +21,7 @@
 | [0039-combination-sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
@@ -254,6 +255,7 @@
 | [0015-3sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/aashi-mishra22/DSA-Training/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0018-4sum/) | Medium |
+| [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/aashi-mishra22/DSA-Training/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/aashi-mishra22/DSA-Training/tree/main/0217-contains-duplicate/) | Easy |
@@ -392,6 +394,7 @@
 | [0039-combination-sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
