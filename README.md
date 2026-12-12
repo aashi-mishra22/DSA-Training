@@ -22,6 +22,7 @@
 | [0040-combination-sum-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
+| [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
@@ -114,6 +115,7 @@
 | [0013-roman-to-integer](https://github.com/aashi-mishra22/DSA-Training/tree/main/0013-roman-to-integer/) | Easy |
 | [0029-divide-two-integers](https://github.com/aashi-mishra22/DSA-Training/tree/main/0029-divide-two-integers/) | Medium |
 | [0043-multiply-strings](https://github.com/aashi-mishra22/DSA-Training/tree/main/0043-multiply-strings/) | Medium |
+| [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
 | [0231-power-of-two](https://github.com/aashi-mishra22/DSA-Training/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/aashi-mishra22/DSA-Training/tree/main/0258-add-digits/) | Easy |
@@ -276,6 +278,7 @@
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/aashi-mishra22/DSA-Training/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/aashi-mishra22/DSA-Training/tree/main/0037-sudoku-solver/) | Hard |
+| [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
 | [0733-flood-fill](https://github.com/aashi-mishra22/DSA-Training/tree/main/0733-flood-fill/) | Easy |
 | [0867-transpose-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/1572-matrix-diagonal-sum/) | Easy |
