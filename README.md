@@ -25,6 +25,7 @@
 | [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/aashi-mishra22/DSA-Training/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
+| [0056-merge-intervals](https://github.com/aashi-mishra22/DSA-Training/tree/main/0056-merge-intervals/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aashi-mishra22/DSA-Training/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -259,6 +260,7 @@
 | [0016-3sum-closest](https://github.com/aashi-mishra22/DSA-Training/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/0018-4sum/) | Medium |
 | [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
+| [0056-merge-intervals](https://github.com/aashi-mishra22/DSA-Training/tree/main/0056-merge-intervals/) | Medium |
 | [0088-merge-sorted-array](https://github.com/aashi-mishra22/DSA-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/aashi-mishra22/DSA-Training/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/aashi-mishra22/DSA-Training/tree/main/0217-contains-duplicate/) | Easy |
@@ -457,4 +459,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/aashi-mishra22/DSA-Training/tree/main/0037-sudoku-solver/) | Hard |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/aashi-mishra22/DSA-Training/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
