@@ -24,6 +24,7 @@
 | [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/aashi-mishra22/DSA-Training/tree/main/0053-maximum-subarray/) | Medium |
+| [0054-spiral-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/aashi-mishra22/DSA-Training/tree/main/0056-merge-intervals/) | Medium |
 | [0066-plus-one](https://github.com/aashi-mishra22/DSA-Training/tree/main/0066-plus-one/) | Easy |
@@ -282,6 +283,7 @@
 | [0036-valid-sudoku](https://github.com/aashi-mishra22/DSA-Training/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/aashi-mishra22/DSA-Training/tree/main/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0054-spiral-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/aashi-mishra22/DSA-Training/tree/main/0733-flood-fill/) | Easy |
 | [0867-transpose-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/aashi-mishra22/DSA-Training/tree/main/1572-matrix-diagonal-sum/) | Easy |
@@ -290,6 +292,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/aashi-mishra22/DSA-Training/tree/main/0043-multiply-strings/) | Medium |
+| [0054-spiral-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0054-spiral-matrix/) | Medium |
 | [0258-add-digits](https://github.com/aashi-mishra22/DSA-Training/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/aashi-mishra22/DSA-Training/tree/main/0412-fizz-buzz/) | Easy |
 | [0867-transpose-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0867-transpose-matrix/) | Easy |
