@@ -24,6 +24,7 @@
 | [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/aashi-mishra22/DSA-Training/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/aashi-mishra22/DSA-Training/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/aashi-mishra22/DSA-Training/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/aashi-mishra22/DSA-Training/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/aashi-mishra22/DSA-Training/tree/main/0055-jump-game/) | Medium |
@@ -418,6 +419,7 @@
 | [0040-combination-sum-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/aashi-mishra22/DSA-Training/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/aashi-mishra22/DSA-Training/tree/main/0047-permutations-ii/) | Medium |
+| [0051-n-queens](https://github.com/aashi-mishra22/DSA-Training/tree/main/0051-n-queens/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,6 +472,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/aashi-mishra22/DSA-Training/tree/main/0037-sudoku-solver/) | Hard |
+| [0051-n-queens](https://github.com/aashi-mishra22/DSA-Training/tree/main/0051-n-queens/) | Hard |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
